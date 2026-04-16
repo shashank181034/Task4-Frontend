@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI, sans-serif;}
+
+body{background:#1e1e1e;color:#ddd;}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:#111;
+}
+
+nav a{
+  color:#aaa;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+.section{padding:80px 60px;}
+
+.hero{
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.hero img{width:50%;border-radius:10px;}
+
+.hero-text h1{font-size:36px;margin-bottom:15px;color:#fff;}
+.hero-text p{color:#aaa;margin-bottom:20px;}
+
+.btn{
+  border:1px solid #f43f5e;
+  color:#f43f5e;
+  padding:10px 20px;
+  text-decoration:none;
+  display:inline-block;
+}
+
+.about{
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.about img{width:40%;border-radius:10px;}
+
+.stats{
+  display:flex;
+  gap:20px;
+  margin-top:20px;
+}
+
+.stat{
+  border:1px solid #333;
+  padding:20px;
+  text-align:center;
+}
+
+.services{
+  display:flex;
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  border:1px solid #333;
+  padding:20px;
+  width:30%;
+}
+
+.testimonials{
+  display:flex;
+  gap:20px;
+}
+
+.testimonial{
+  border:1px solid #333;
+  padding:20px;
+  width:30%;
+}
+
+.contact{
+  display:flex;
+  gap:40px;
+}
+
+form input, form textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  background:#111;
+  border:1px solid #333;
+  color:white;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Portfolio</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="section hero">
+  <img src="https://images.unsplash.com/photo-1581091215367-59ab6b2a2c6d" alt="work">
+  <div class="hero-text">
+    <h1>Stellar Brand Identity</h1>
+    <p>Creative brand identity system for innovative startups.</p>
+    <a href="#" class="btn">View Case Study</a>
+  </div>
+</section>
+
+<section class="section about">
+  <div>
+    <h2>Crafting Digital Experiences</h2>
+    <p>We create modern and engaging designs for digital products.</p>
+    <div class="stats">
+      <div class="stat">50+ Projects</div>
+      <div class="stat">30+ Clients</div>
+      <div class="stat">8 Years</div>
+    </div>
+  </div>
+  <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6" alt="person">
+</section>
+
+<section class="section">
+  <h2>What I Do</h2>
+  <div class="services">
+    <div class="card">
+      <h3>01 Brand Identity</h3>
+      <p>Creating strong brand visuals.</p>
+    </div>
+    <div class="card">
+      <h3>02 Web Design</h3>
+      <p>Designing modern websites.</p>
+    </div>
+    <div class="card">
+      <h3>03 Strategy</h3>
+      <p>Helping brands grow digitally.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Client Testimonials</h2>
+  <div class="testimonials">
+    <div class="testimonial">Great work and attention to detail.</div>
+    <div class="testimonial">Amazing design and delivery.</div>
+    <div class="testimonial">Highly recommended.</div>
+  </div>
+</section>
+
+<section class="section contact">
+  <div>
+    <h2>Let's Work Together</h2>
+    <p>Send a message and let's build something great.</p>
+  </div>
+  <form>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Portfolio</p>
+</footer>
+
+</body>
+</html>

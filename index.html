@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudSync</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI, sans-serif;}
+
+body{
+  background: linear-gradient(to bottom,#0b1023,#111827);
+  color:#fff;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,0.3);
+  backdrop-filter:blur(10px);
+}
+
+nav a{
+  color:#cbd5f5;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+.hero{
+  text-align:center;
+  padding:120px 20px;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  color:#94a3b8;
+  margin-bottom:30px;
+}
+
+.btn{
+  background:#6366f1;
+  padding:12px 25px;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+}
+
+.section{
+  padding:80px 60px;
+  text-align:center;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:25px;
+  border-radius:15px;
+  width:280px;
+  backdrop-filter:blur(10px);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.pricing{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+
+.price-card{
+  background:rgba(255,255,255,0.05);
+  padding:30px;
+  border-radius:15px;
+  width:260px;
+}
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.stat{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:10px;
+  width:180px;
+}
+
+.contact{
+  display:flex;
+  gap:30px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+form{
+  background:rgba(255,255,255,0.05);
+  padding:25px;
+  border-radius:10px;
+  width:300px;
+}
+
+input,textarea{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border:none;
+  border-radius:5px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#020617;
+  margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>CloudSync</h2>
+  <nav>
+    <a href="#">Features</a>
+    <a href="#">Pricing</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Cloud Storage That Scales With Your Team</h1>
+  <p>Secure, fast, and intelligent file management</p>
+  <a href="#" class="btn">Get Started Free</a>
+</section>
+
+<section class="section">
+  <h2>Everything You Need</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Security</h3>
+      <p>Encrypted and protected data</p>
+    </div>
+    <div class="card">
+      <h3>Collaboration</h3>
+      <p>Work together in real-time</p>
+    </div>
+    <div class="card">
+      <h3>Fast</h3>
+      <p>Lightning fast uploads</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <div class="price-card">
+      <h3>Starter</h3>
+      <p>$7/month</p>
+    </div>
+    <div class="price-card">
+      <h3>Pro</h3>
+      <p>$36/month</p>
+    </div>
+    <div class="price-card">
+      <h3>Enterprise</h3>
+      <p>$106/month</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Trusted Worldwide</h2>
+  <div class="stats">
+    <div class="stat">99.9% Uptime</div>
+    <div class="stat">150+ Countries</div>
+    <div class="stat">2M+ Files</div>
+    <div class="stat">24/7 Support</div>
+  </div>
+</section>
+
+<section class="section contact">
+  <form>
+    <h3>Contact Us</h3>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 CloudSync</p>
+</footer>
+
+</body>
+</html>
